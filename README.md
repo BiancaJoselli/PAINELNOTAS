@@ -28,12 +28,12 @@ Painel de Notas
 # Teste
 
 rode na pasta do projeto: 
-python3 -m unittest discover -s tests -v
+'''python3 -m unittest discover -s tests -v'''
 
 
-python3 -m painel \
+'''python3 -m painel \
   --alunos data/alunos.csv \
   --notas data/notas.csv \
   --config data/config.json \
   --formato texto \
-  --output output/
+  --output output/'''
